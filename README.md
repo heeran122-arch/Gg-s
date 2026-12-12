@@ -1,22 +1,31 @@
 # GGS Community
 
-Source code for the GGS Community website.
+Source code for the official GGS Community website.
 
-## Project
+## Stack
+- React
+- Vite
+- TypeScript
+- Plain CSS
+- lucide-react icons
 
-- Frontend: React + Vite + TypeScript
-- Styling: CSS
-- Backend: AppDeploy server routes
-- Live deployment: https://ggs-community-6halwe.v2.appdeploy.ai/
-- Community YouTube: https://youtube.com/@officialggs
+## Local development
+```bash
+npm install
+npm run dev
+```
 
-## Development note
+## Production build
+```bash
+npm run build
+npm run preview
+```
 
-The current live build uses AppDeploy's injected `@appdeploy/client` and `@appdeploy/sdk` packages for authentication, API routes, and role-based staff access. Those integrations must remain configured in the deployment environment. Do not put passwords, API keys, or other secrets in this repository.
+## Official channel
+https://youtube.com/@officialggs
 
-## Staff identities
-
+## Staff
 - Owner display handle: `ggs`
 - Co-Owner display handle: `Heeran`
 
-These are display handles, not standalone login credentials. Access is enforced through authenticated server-side roles.
+The public site is standalone and does not use AppDeploy. Staff authentication is intentionally not enabled yet: username-only accounts require a secure server-side authentication service. Do not put passwords, API keys, or secrets in this repository.
