@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Owner signs in and sees the protected staff dashboard",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "secure sign-in restoration",
+      "owner role access",
+      "protected staff dashboard"
+    ],
+    "description": "Verifies the authenticated app owner can enter the staff portal and see owner-only controls.",
+    "steps": [
+      "Sign in using the AppDeploy account that owns this app",
+      "Open the Staff access section",
+      "Verify the dashboard shows Owner and the Co-Owner invitation form"
+    ],
+    "expected": "The signed-in owner sees the staff dashboard, Owner access level, and Co-Owner invitation form."
+  },
+  {
+    "name": "Anonymous visitor cannot enter staff controls",
+    "viewport": "mobile",
+    "covers": [
+      "anonymous access denial",
+      "public homepage",
+      "staff login gate"
+    ],
+    "description": "Verifies a visitor can browse public content but cannot see staff tools without signing in.",
+    "steps": [
+      "Open the public GGS homepage while signed out",
+      "Scroll to Staff access",
+      "Verify the portal asks the visitor to sign in and no team controls are shown"
+    ],
+    "expected": "The public homepage is visible, while staff controls remain hidden behind sign-in."
+  },
+  {
+    "name": "Owner invites the Co-Owner through the staff portal",
+    "viewport": "desktop",
+    "covers": [
+      "role-based Co-Owner invitation",
+      "server-side owner authorization",
+      "invite validation and success feedback"
+    ],
+    "description": "Verifies the owner can send a role-based Co-Owner invitation and receives a visible confirmation.",
+    "steps": [
+      "Sign in as the app owner",
+      "Enter a valid Co-Owner email address",
+      "Submit the invitation form"
+    ],
+    "expected": "The server sends a Co-Owner invitation and the portal displays a success confirmation."
+  },
+  {
+    "name": "Signed-in non-staff member is refused staff controls",
+    "viewport": "mobile",
+    "covers": ["role boundary enforcement", "member-only state", "sign out"],
+    "description": "Verifies an authenticated user without a staff role does not receive the staff dashboard.",
+    "steps": [
+      "Sign in with an account that has no staff role",
+      "Open Staff access",
+      "Verify the page explains that an owner invitation is required"
+    ],
+    "expected": "The user sees member-only messaging and no owner or Co-Owner controls."
+  }
+]
