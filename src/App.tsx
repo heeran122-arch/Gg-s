@@ -135,7 +135,7 @@ function App() {
       <div className="ambient ambient-two" />
       <header className="topbar">
         <a className="brand" href="#home" aria-label="GGS Community home">
-          <span className="brand-mark">G</span>
+          <img className="brand-logo" src="/resources/ggs-logo.jpeg" alt="GGS skull logo" />
           <span className="brand-copy">
             GGS<span>COMMUNITY</span>
           </span>
@@ -204,6 +204,9 @@ function App() {
               <a className="button button-quiet" href="#staff">
                 <ShieldCheck size={16} /> Staff portal
               </a>
+              <a className="button button-quiet" href="https://youtube.com/@officialggs" target="_blank" rel="noreferrer">
+                <Video size={16} /> YouTube channel <ArrowUpRight size={15} />
+              </a>
             </div>
             <div className="hero-footnote">
               <span className="pulse-dot" /> COMMUNITY ONLINE{' '}
@@ -218,9 +221,7 @@ function App() {
                 <span>GGS / EST. COMMUNITY</span>
                 <span className="live-pill">● LIVE</span>
               </div>
-              <div className="hero-g">
-                G<span>✦</span>
-              </div>
+              <img className="hero-logo-image" src="/resources/ggs-logo.jpeg" alt="GGS skull with blue headphones" />
               <div className="hero-card-bottom">
                 <span>
                   GOOD GAMES.
