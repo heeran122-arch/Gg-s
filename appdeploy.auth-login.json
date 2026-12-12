@@ -1,0 +1,14 @@
+{
+  "headline": "Welcome to GGS",
+  "subtitle": "Sign in securely to access the GGS staff portal.",
+  "methods": ["google", "apple", "x", "email"],
+  "style": {
+    "mode": "dark",
+    "accentColor": "#c8f169",
+    "backgroundColor": "#10120f",
+    "panelColor": "#191c17",
+    "textColor": "#f1f2e9",
+    "fontFamily": "DM Sans, sans-serif",
+    "borderRadius": 4
+  }
+}
