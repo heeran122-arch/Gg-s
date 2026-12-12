@@ -1039,3 +1039,37 @@ h2 em,
     justify-content: center;
   }
 }
+
+
+/* GGS skull logo and blue-accent brand treatment */
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  background: #050505;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+.hero-card {
+  background: #050505;
+  color: #f4f4f4;
+  border: 1px solid rgba(70, 111, 255, 0.7);
+}
+.hero-card:after {
+  border-color: rgba(70, 111, 255, 0.25);
+}
+.live-pill {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+.hero-logo-image {
+  position: absolute;
+  inset: 38px 35px;
+  width: calc(100% - 70px);
+  height: calc(100% - 76px);
+  object-fit: contain;
+  z-index: 1;
+  background: #050505;
+}
+.footer .brand-logo {
+  width: 42px;
+  height: 42px;
+}
